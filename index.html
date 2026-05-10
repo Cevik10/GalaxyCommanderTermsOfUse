@@ -1,288 +1,299 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Terms of Use for TasteMemory iOS app." />
-  <title>TasteMemory Terms of Use</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms of Use — Galaxy Commander</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Exo+2:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --paper: #f5efe4;
-      --paper-2: #f8f3ea;
-      --card: #fffaf0;
-      --ink: #2e2419;
-      --ink-soft: #5f5243;
-      --sepia: #8a6234;
-      --line: #e3d8c7;
-      --line-strong: #d4c2ab;
-      --shadow: rgba(70, 48, 25, 0.08);
+      --void: #070b14;
+      --surface: #0e1528;
+      --panel: #141e32cc;
+      --holo: #4ee8ff;
+      --gold: #e8c547;
+      --text: #e8f0ff;
+      --muted: #9eb4d4;
+      --line: #2e3f5c;
+      --glow: rgba(78, 232, 255, 0.35);
     }
 
     * { box-sizing: border-box; }
-
-    html, body {
+    html { scroll-behavior: smooth; }
+    body {
       margin: 0;
-      padding: 0;
+      min-height: 100vh;
+      font-family: "Exo 2", system-ui, sans-serif;
+      color: var(--text);
       background:
-        radial-gradient(circle at 20% 0%, #fbf7ef 0%, var(--paper) 45%, #f2e9db 100%);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.68;
+        radial-gradient(1100px 720px at 88% -8%, rgba(232, 197, 71, 0.1), transparent 52%),
+        radial-gradient(1000px 680px at 5% 12%, rgba(78, 232, 255, 0.1), transparent 48%),
+        radial-gradient(ellipse at center, #10182a 0%, var(--void) 72%);
+      line-height: 1.65;
+      font-size: 1.05rem;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1.5px 1.5px at 18% 28%, rgba(255,255,255,0.32) 50%, transparent 51%),
+        radial-gradient(1px 1px at 62% 18%, rgba(255,255,255,0.2) 50%, transparent 51%),
+        radial-gradient(1.2px 1.2px at 44% 86%, rgba(255,255,255,0.26) 50%, transparent 51%),
+        radial-gradient(1px 1px at 92% 64%, rgba(255,255,255,0.16) 50%, transparent 51%);
+      opacity: 0.5;
+      z-index: 0;
     }
 
     .wrap {
-      max-width: 920px;
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 28px 16px 56px;
+      padding: 2.5rem 1.35rem 4rem;
     }
 
-    .top-stamp {
+    header {
+      text-align: center;
+      margin-bottom: 2.25rem;
+    }
+
+    .badge {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      border: 1px solid var(--line-strong);
-      background: rgba(255, 250, 240, 0.75);
-      color: var(--ink-soft);
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
-      padding: 8px 12px;
-      margin-bottom: 14px;
-      backdrop-filter: blur(2px);
-    }
-
-    .card {
-      background: linear-gradient(180deg, var(--card) 0%, var(--paper-2) 100%);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      box-shadow:
-        0 12px 30px var(--shadow),
-        inset 0 1px 0 rgba(255,255,255,0.6);
-      overflow: hidden;
-    }
-
-    .header {
-      padding: 30px 26px 22px;
-      border-bottom: 1px solid var(--line);
-      background:
-        linear-gradient(135deg, rgba(199, 161, 119, 0.12) 0%, rgba(255,255,255,0) 55%);
+      border: 1px solid rgba(232, 197, 71, 0.45);
+      background: linear-gradient(135deg, rgba(20, 30, 50, 0.92), rgba(14, 21, 40, 0.78));
+      box-shadow: 0 0 22px rgba(232, 197, 71, 0.18);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
     }
 
     h1 {
-      margin: 0 0 8px;
-      font-size: clamp(1.6rem, 3vw, 2rem);
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-      color: var(--ink);
+      font-family: "Orbitron", sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.55rem, 4.2vw, 2.05rem);
+      letter-spacing: 0.06em;
+      margin: 1rem 0 0.35rem;
+      background: linear-gradient(90deg, var(--gold), var(--holo));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
-    .sub {
-      margin: 0;
-      color: var(--ink-soft);
-      font-size: 0.96rem;
-    }
-
-    .body {
-      padding: 26px;
-    }
-
-    h2 {
-      margin: 26px 0 10px;
-      font-size: 1.08rem;
-      color: var(--ink);
-      letter-spacing: 0.01em;
-    }
-
-    h2:first-child { margin-top: 0; }
-
-    p, li {
-      color: var(--ink-soft);
-      margin: 0 0 12px;
+    .subtitle {
+      color: var(--muted);
       font-size: 0.98rem;
+      max-width: 36rem;
+      margin: 0 auto;
     }
 
-    ul {
-      margin: 0 0 12px 18px;
-      padding: 0;
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.5rem 1.35rem;
+      margin-bottom: 1.1rem;
+      backdrop-filter: blur(10px);
+      box-shadow:
+        0 0 0 1px rgba(78, 232, 255, 0.05) inset,
+        0 18px 48px rgba(0, 0, 0, 0.45);
     }
 
-    li { margin-bottom: 8px; }
+    .card h2 {
+      font-family: "Orbitron", sans-serif;
+      font-size: 1.02rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 0.75rem;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
 
-    strong { color: var(--ink); }
+    .card h2::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 1px;
+      background: var(--holo);
+      box-shadow: 0 0 12px var(--holo);
+      flex-shrink: 0;
+    }
+
+    .card p { margin: 0.5rem 0; color: var(--text); }
+    .card ul { margin: 0.5rem 0 0.25rem; padding-left: 1.2rem; color: var(--muted); }
+    .card li { margin: 0.35rem 0; }
 
     a {
-      color: var(--sepia);
-      text-decoration-thickness: 1px;
-      text-underline-offset: 2px;
+      color: var(--holo);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(78, 232, 255, 0.35);
+    }
+    a:hover { border-bottom-color: var(--holo); }
+
+    .contact {
+      border-color: rgba(78, 232, 255, 0.35);
+      background: linear-gradient(145deg, rgba(20, 30, 50, 0.92), rgba(10, 14, 26, 0.88));
+    }
+    .contact h2 { color: var(--holo); }
+    .contact .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin-top: 0.75rem;
+    }
+    .contact .kv { min-width: 200px; }
+    .contact .label {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .contact .value {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-top: 0.2rem;
     }
 
-    a:hover { color: #6f4b24; }
-
-    .rule {
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .foot-line {
       height: 1px;
-      background: linear-gradient(90deg, transparent, var(--line), transparent);
-      margin: 18px 0 8px;
-    }
-
-    .notice {
-      background: rgba(255,255,255,0.45);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 14px 14px 2px;
-      margin-bottom: 10px;
-    }
-
-    .footer-note {
-      margin-top: 20px;
-      padding-top: 14px;
-      border-top: 1px dashed var(--line-strong);
-      font-size: 0.92rem;
-      color: var(--ink-soft);
-    }
-
-    @media (max-width: 640px) {
-      .header { padding: 24px 18px 18px; }
-      .body { padding: 18px; }
-      .wrap { padding: 18px 10px 34px; }
+      max-width: 200px;
+      margin: 1.25rem auto;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.45;
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="top-stamp">TasteMemory · Terms</div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <header>
+      <div class="badge">Galaxy Commander</div>
+      <h1>Terms of Use</h1>
+      <p class="subtitle">These terms govern your use of the application. By installing or using the app, you agree to them (subject to any mandatory law).</p>
+    </header>
 
     <section class="card">
-      <header class="header">
-        <h1>Terms of Use for TasteMemory</h1>
-        <p class="sub"><strong>Effective date:</strong> May 6, 2026</p>
-      </header>
+      <h2>Agreement</h2>
+      <p>By accessing or using <strong>Galaxy Commander</strong> (“the App”), you agree to these Terms of Use and our Privacy Policy (if published). If you do not agree, do not use the App.</p>
+    </section>
 
-      <div class="body">
-        <div class="notice">
-          <p>
-            These Terms of Use ("Terms") govern your use of the TasteMemory iOS application ("App"),
-            provided by <strong>Agile Conqueror Company</strong> ("we", "our", or "us").
-          </p>
+    <section class="card">
+      <h2>Eligibility</h2>
+      <p>State the minimum age and any regional requirements (e.g., parental consent). Replace this placeholder with your actual rule.</p>
+    </section>
+
+    <section class="card">
+      <h2>License to use</h2>
+      <p>We grant you a limited, non-exclusive, non-transferable, revocable license to download and use the App for personal, non-commercial entertainment, subject to these Terms and the platform rules (Apple App Store).</p>
+    </section>
+
+    <section class="card">
+      <h2>Acceptable use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Reverse engineer, decompile, or attempt to extract source code except where permitted by law.</li>
+        <li>Circumvent security, access controls, or payment systems.</li>
+        <li>Use the App to harass others, upload unlawful content, or infringe third-party rights.</li>
+        <li>Automate access or overload systems (bots, scraping) without permission.</li>
+      </ul>
+      <p>Add or remove items to match your product and platform policies.</p>
+    </section>
+
+    <section class="card">
+      <h2>Accounts &amp; purchases</h2>
+      <p>If the App offers in-app purchases or subscriptions, explain that transactions are processed by the platform provider, renewal/cancellation is managed through platform settings, and any free trial rules you offer.</p>
+    </section>
+
+    <section class="card">
+      <h2>Virtual items</h2>
+      <p>If applicable: virtual currency/items have no real-world cash value, are licensed not sold, may be modified or discontinued, and are non-refundable except as required by law or platform policy.</p>
+    </section>
+
+    <section class="card">
+      <h2>Intellectual property</h2>
+      <p>The App, its design, assets, and branding are protected by intellectual property laws. You receive only the rights expressly granted here. Third-party trademarks or content may appear under license or as permitted by law—replace with your accurate statement.</p>
+    </section>
+
+    <section class="card">
+      <h2>Third-party services</h2>
+      <p>The App may integrate third-party services (analytics, ads, authentication, cloud). Their terms may apply. List major categories you actually use.</p>
+    </section>
+
+    <section class="card">
+      <h2>Updates &amp; availability</h2>
+      <p>We may release updates that change features or require installation of new versions. We do not guarantee uninterrupted availability.</p>
+    </section>
+
+    <section class="card">
+      <h2>Disclaimer of warranties</h2>
+      <p><strong>To the maximum extent permitted by law,</strong> the App is provided “as is” and “as available” without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, and non-infringement.</p>
+    </section>
+
+    <section class="card">
+      <h2>Limitation of liability</h2>
+      <p><strong>To the maximum extent permitted by law,</strong> we are not liable for indirect, incidental, special, consequential, or punitive damages, or loss of profits/data, arising from your use of the App. Your sole remedy may be to stop using the App. Adjust caps/exceptions as required in your jurisdiction.</p>
+    </section>
+
+    <section class="card">
+      <h2>Indemnity</h2>
+      <p>To the extent permitted by law, you agree to indemnify and hold harmless the developer from claims arising out of your misuse of the App or violation of these Terms.</p>
+    </section>
+
+    <section class="card">
+      <h2>Termination</h2>
+      <p>We may suspend or terminate access if you violate these Terms or if required for legal or security reasons. You may stop using the App at any time.</p>
+    </section>
+
+    <section class="card">
+      <h2>Governing law</h2>
+      <p>Specify the country/state whose laws govern and the venue for disputes, consistent with Apple’s requirements and your legal advice. Placeholder: <em>[Insert governing law and jurisdiction]</em>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Changes to these terms</h2>
+      <p>We may update these Terms. Material changes may be communicated via the App or by updating the “Last updated” date. Continued use after changes may constitute acceptance—align wording with your lawyer’s recommendation.</p>
+    </section>
+
+    <section class="card contact" id="contact">
+      <h2>Contact</h2>
+      <p>For questions about these Terms:</p>
+      <div class="row">
+        <div class="kv">
+          <div class="label">Developer</div>
+          <div class="value">Hakan Çevik</div>
         </div>
-
-        <h2>1) Acceptance of Terms</h2>
-        <p>
-          By downloading, accessing, or using TasteMemory, you agree to these Terms.
-          If you do not agree, please do not use the App.
-        </p>
-
-        <h2>2) Description of the Service</h2>
-        <p>
-          TasteMemory is a personal archive app for saving entries, collections, notes, and related media.
-          Core app data is intended to be stored locally on your device.
-        </p>
-
-        <h2>3) Eligibility</h2>
-        <p>
-          You must comply with applicable laws and Apple App Store requirements to use this App.
-          If you are under the age required by your jurisdiction, use must be supervised by a parent or guardian.
-        </p>
-
-        <h2>4) Subscriptions and Purchases</h2>
-        <p>
-          TasteMemory may offer auto-renewable subscriptions and/or non-consumable purchases for premium features.
-        </p>
-        <ul>
-          <li>Payments are billed by Apple through your Apple ID account at purchase confirmation.</li>
-          <li>Auto-renewable subscriptions renew automatically unless cancelled at least 24 hours before period end.</li>
-          <li>Your account is charged for renewal within 24 hours before the end of the current period.</li>
-          <li>You can manage or cancel subscriptions in your Apple ID subscription settings after purchase.</li>
-          <li>Any free trial (if offered) converts to a paid subscription unless cancelled before trial ends.</li>
-        </ul>
-        <p>
-          Manage subscriptions:
-          <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">
-            https://apps.apple.com/account/subscriptions
-          </a>
-        </p>
-
-        <h2>5) Apple Standard EULA</h2>
-        <p>
-          Where required, your use of the App is also subject to Apple’s Standard End User License Agreement (EULA):
-        </p>
-        <p>
-          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">
-            https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-          </a>
-        </p>
-
-        <h2>6) User Content and Responsibilities</h2>
-        <p>
-          You are solely responsible for content you create, store, or share using the App.
-          You agree not to use the App to:
-        </p>
-        <ul>
-          <li>Violate laws or regulations.</li>
-          <li>Infringe intellectual property or privacy rights of others.</li>
-          <li>Store or distribute harmful, abusive, or unlawful content.</li>
-        </ul>
-
-        <h2>7) Privacy</h2>
-        <p>
-          Your use of the App is also governed by our Privacy Policy:
-          <a href="https://YOUR_GITHUB_PAGES_URL/privacy" target="_blank" rel="noopener">
-            https://YOUR_GITHUB_PAGES_URL/privacy
-          </a>
-        </p>
-        <p>
-          For subscription infrastructure, we may use third-party providers such as RevenueCat and Apple.
-        </p>
-
-        <h2>8) Availability and Changes</h2>
-        <p>
-          We may modify, suspend, or discontinue any part of the App at any time, with or without notice.
-          We may also update features, pricing, and these Terms as needed.
-        </p>
-
-        <h2>9) Disclaimer of Warranties</h2>
-        <p>
-          The App is provided on an "as is" and "as available" basis, without warranties of any kind,
-          express or implied, to the fullest extent permitted by law.
-        </p>
-
-        <h2>10) Limitation of Liability</h2>
-        <p>
-          To the maximum extent permitted by law, Agile Conqueror Company will not be liable for any indirect,
-          incidental, special, consequential, or punitive damages, or any loss of data, profits, or goodwill
-          arising from use of (or inability to use) the App.
-        </p>
-
-        <h2>11) Termination</h2>
-        <p>
-          We may suspend or terminate access to the App if you violate these Terms or misuse the service.
-          You may stop using the App at any time by uninstalling it.
-        </p>
-
-        <h2>12) Governing Law</h2>
-        <p>
-          These Terms are governed by the laws applicable in your jurisdiction, unless otherwise required by consumer law.
-          If a provision is found unenforceable, the remaining provisions will remain in effect.
-        </p>
-
-        <div class="rule"></div>
-
-        <h2>13) Contact</h2>
-        <p>
-          If you have any questions about these Terms, contact:
-        </p>
-        <p>
-          <strong>Email:</strong>
-          <a href="mailto:hakanxcevik7@gmail.com">hakanxcevik7@gmail.com</a><br />
-          <strong>Developer:</strong> Agile Conqueror Company
-        </p>
-
-        <p class="footer-note">
-          This page is intended for the TasteMemory iOS application and can be used as the Terms of Use URL
-          in App Store Connect.
-        </p>
+        <div class="kv">
+          <div class="label">Email</div>
+          <div class="value"><a href="mailto:hakanxcevik7@gmail.com">hakanxcevik7@gmail.com</a></div>
+        </div>
       </div>
     </section>
-  </main>
+
+    <footer>
+      <div class="foot-line"></div>
+      <p>© <span id="y"></span> Hakan Çevik · Galaxy Commander</p>
+      <p style="margin-top:0.35rem;">Last updated: <!-- YYYY-MM-DD --> replace when you publish.</p>
+    </footer>
+  </div>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
